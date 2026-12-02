@@ -1,22 +1,51 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "",
   "showTags": false,
   "showAttachments": false,
-  "hideUnresolved": false,
+  "hideUnresolved": true,
   "showOrphans": true,
-  "collapse-color-groups": true,
-  "colorGroups": [],
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:03_MOC",
+      "color": {
+        "a": 1,
+        "rgb": 10833919
+      }
+    },
+    {
+      "query": "path:02_Concetti",
+      "color": {
+        "a": 1,
+        "rgb": 3844863
+      }
+    },
+    {
+      "query": "path:01_Comandi",
+      "color": {
+        "a": 1,
+        "rgb": 5294200
+      }
+    },
+    {
+      "query": "path:00_Appunti",
+      "color": {
+        "a": 1,
+        "rgb": 16750848
+      }
+    }
+  ],
   "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
-  "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.37175392073469554,
+  "textFadeMultiplier": -0.5,
+  "nodeSizeMultiplier": 1.15,
+  "lineSizeMultiplier": 0.9,
+  "collapse-forces": false,
+  "centerStrength": 0.45,
+  "repelStrength": 12,
+  "linkStrength": 0.8,
+  "linkDistance": 220,
+  "scale": 0.2087335512459437,
   "close": true
 }

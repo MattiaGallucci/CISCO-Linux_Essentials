@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "2d1bb61269a1f4ea",
+        "id": "b2dac242162e7b4b",
         "type": "tabs",
         "children": [
           {
-            "id": "9bfb14161360145f",
+            "id": "011fef228996b558",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -79,7 +79,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "56dfbca23efad941",
@@ -181,8 +182,12 @@
       "bases:Crea nuova Base": false
     }
   },
-  "active": "9bfb14161360145f",
+  "active": "011fef228996b558",
   "lastOpenFiles": [
+    "assets/obsidian-graph.png",
+    "assets/image.png",
+    "assets",
+    "README.md",
     "01_Comandi/apropos.md",
     "01_Comandi/false.md",
     "01_Comandi/iptables.md",
@@ -207,8 +212,6 @@
     "01_Comandi/w.md",
     "01_Comandi/unxz.md",
     "01_Comandi/unset.md",
-    "01_Comandi/uname.md",
-    "01_Comandi/locate.md",
     "Senza nome.canvas"
   ]
 }
